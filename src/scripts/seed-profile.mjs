@@ -204,7 +204,7 @@ const profileData = {
         "Docker",
         "CI/CD (GitHub Actions)",
         "Enhetstestning (Unit Testing)",
-        "Microsoft Azure",
+        "Microsoft Azure (grundläggande)",
         "Nginx",
         "WSL2 / Linux",
         "Git & GitHub",
