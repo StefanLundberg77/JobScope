@@ -29,7 +29,7 @@ export function SettingsView() {
   const [apiKey, setApiKey] = useState("");
   const [hasEnvKey, setHasEnvKey] = useState(false);
   const [aiModel, setAiModel] = useState("gemini-3.6-flash");
-  const [targetRole, setTargetRole] = useState("Systemutvecklare & AI-utvecklare");
+  const [targetRole, setTargetRole] = useState("Mjukvaruutvecklare");
   const [targetLocations, setTargetLocations] = useState("Göteborg");
   const [workPreference, setWorkPreference] = useState("any");
   const [broadItSearch, setBroadItSearch] = useState(true);

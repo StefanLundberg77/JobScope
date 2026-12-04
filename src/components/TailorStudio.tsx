@@ -1603,7 +1603,7 @@ export function TailorStudio({
                     </h1>
                     <div className="text-sm font-medium text-neutral-700 mt-0.5">
                       {translateJobTitle(
-                        masterProfile?.title || (activeLanguage === "en" ? "Software Developer & AI Engineer" : "Systemutvecklare & AI-utvecklare"),
+                        masterProfile?.title || (activeLanguage === "en" ? "Software Developer" : "Mjukvaruutvecklare"),
                         activeLanguage
                       )}
                     </div>

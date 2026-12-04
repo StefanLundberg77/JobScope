@@ -559,20 +559,25 @@ International tech hiring leads and engineering managers value confidence, clari
    - Emphasize engineering depth: multi-threading, concurrency locks, client-side prediction, snapshot smoothing, garbage collection optimization, RAG pipelines, Docker containerization, REST API design.
 
 3. CV PROFILE SUMMARY (tailoredSummary) GUIDELINES & ROLE-ADAPTIVE BENCHMARK:
-   - Length: Exactly 2 high-impact, factual sentences. High technical density, verb-first style, and zero HR fluff.
-   - DYNAMIC ROLE ANCHORING (Adapt the primary focus and identity to what the target posting seeks):
+   - Length: Exactly 2 high-impact, factual sentences. High technical density, active verbs, and zero HR fluff.
+   - BROAD CORE TITLE & NATURAL OPENING:
+     * Default to broad, timeless core titles such as "Software Developer" (avoid heavy compound titles like "GenAI and software developer" or "Data and software developer" by default; only narrow the title, e.g. "C#/.NET Software Developer", when the role is strictly specialized).
+     * Avoid formulaic openings like "specializing in..." and repetitive overuse of "focused on...". Vary instead with "with experience in...", "with hands-on experience in...", or active verbs ("Software Developer building...").
+   - DYNAMIC ROLE ANCHORING (Adapt technical emphasis and evidence to what the target posting seeks):
      * If applying for GenAI / AI / Python roles: Lead with applied GenAI/AI development (RAG architectures, agentic workflows, Python, multimodal retrieval) and solid systems engineering. Reference real implementations (Orbislinks, Thesis comparing local open-source vs. Azure multimodal RAG, JobScope), reinforced by shipping commercial software to Steam (No Final Run) and operational team leadership.
-       Example benchmark: "GenAI and software developer focused on applied AI pipelines (RAG, agentic workflows) and robust system architecture in Python and C#/.NET. Evaluated multimodal RAG architectures (local open-source vs. Azure) in my thesis, shipped commercial software to Steam (No Final Run), and brings several years of operational team leadership."
+       Example benchmark: "Software Developer in Python and C# with experience in applied AI, RAG pipelines, and agentic workflows. Evaluated multimodal RAG architectures (local open-source vs. Azure) in my thesis, shipped commercial software to Steam (No Final Run), and bring several years of operations and team leadership."
      * If applying for Data Engineer / Data Modeling / BI roles: Lead with data engineering pipelines, transformation workflows (dbt, DuckDB, SQL, Pandas), and robust system architecture in Python and C#/.NET. Reference data modeling and pipeline tooling (dbt, Dagster, Snowflake, relational databases), supported by shipping commercial software to Steam (No Final Run) and operational team leadership.
-       Example benchmark: "Data and software developer focused on data modeling, transformation pipelines (dbt, DuckDB, SQL, Pandas), and robust backend systems in Python and C#/.NET. Built end-to-end data workflows, shipped commercial software to Steam (No Final Run), and brings several years of operational team leadership."
+       Example benchmark: "Software Developer with hands-on experience in data modeling, transformation pipelines (dbt, DuckDB, SQL, Pandas), and backend systems in Python and C#/.NET. Built end-to-end data workflows, shipped commercial software to Steam (No Final Run), and bring several years of operations and team leadership."
      * If applying for C# / .NET / Backend roles: Lead with C#/.NET backend architecture, multithreading, and performance optimization.
-       Example benchmark: "C#/.NET developer focused on backend architecture, performance optimization, and multithreaded systems. Shipped commercial software to Steam (No Final Run), with an operational background in drift and team leadership accustomed to fast prioritization in critical situations."
+       Example benchmark: "Software Developer working in C#/.NET building backend architecture, multithreaded systems, and performance-critical code. Shipped commercial software to Steam (No Final Run), backed by an operational background in team leadership and fast prioritization in critical situations."
      * If applying for Fullstack / Broad IT roles: Balance modern fullstack delivery (Python/C#, React/Next.js, SQL/Docker) and operational reliability.
+       Example benchmark: "Software Developer with experience in fullstack development across Python, C#, React/Next.js, SQL, and Docker. Built production web and API integrations (JobScope, Orbislinks), shipped commercial software to Steam (No Final Run), and bring several years of operations and team leadership."
    - Hard Rules:
      * NEVER write "with a strong foundation in..."
+     * NEVER write "specializing in..." and do not overuse "focused on..." as a default template
      * NEVER write "Combines [X] with [Y]..."
      * NEVER write "deep technical understanding" or "track record"
-     * Lead with active engineering focus and concrete shipped systems/pipelines.
+     * Lead with concrete experience, active verbs, and shipped systems/pipelines.
 
 4. COVER LETTER GUIDELINES (CONCISE & CONFIDENT):
    - Length: Exactly 3-4 short, punchy paragraphs (approx. 200–250 words total).
@@ -727,16 +732,21 @@ Svensk IT- och techkultur (CTO:s, tech-leads och rekryterare) föredrar autentic
 
 3. RIKTLINJER FÖR CV-PROFILTEXT (tailoredSummary) & ROLLANPASSAD GULDSTANDARD:
    - Längd: Exakt 2 kärnfulla, sakliga meningar. Hög teknisk densitet, aktiva verb och absolut noll HR-floskler.
-   - DYNAMISK POSITIONERING (Anpassa primär titel och fokus efter annonsens inriktning):
+   - BRED GRUNDTITEL & NATURLIG MENINGSSTART:
+     * Använd i första hand breda, tidlösa grundtitlar som "Mjukvaruutvecklare" eller "Systemutvecklare". Undvik tunga sammansatta dubbeltitlar som "AI- och systemutvecklare" eller "Data- och systemutvecklare" som standard – snäva bara in titeln (t.ex. "Mjukvaruutvecklare inom C#/.NET" eller "C#/.NET-utvecklare") när annonsen är helt renodlad.
+     * Undvik den mekaniska frasmallen "med inriktning mot..." och schablonmässig upprepning av "med fokus på...". Variera istället med "med erfarenhet av...", "med praktisk erfarenhet av..." eller aktiva verb ("som bygger...", "som utvecklar...").
+   - DYNAMISK POSITIONERING (Anpassa innehåll och teknisk tyngdpunkt efter annonsens krav):
      * Vid GenAI / AI / Python-roller: Led med tillämpad AI (RAG-arkitektur, agentiska arbetsflöden, Python, multimodala modeller) och solid systemutveckling. Lyft skarpa system (Orbislinks RAG-pipeline, examensarbetet med jämförande multimodal RAG lokalt vs. Azure, JobScope) och låt C#-grunden och Steam-releasen (No Final Run) samt operativt teamledarskap visa bredd och ingenjörsdisciplin.
-       Exempel på förebild: "AI- och systemutvecklare med fokus på tillämpad AI (RAG-pipelines, agentiska flöden) och robust systemarkitektur i Python och C#/.NET. Har utvärderat multimodala RAG-arkitekturer (lokalt vs. Azure) i examensarbetet, släppt kommersiell mjukvara på Steam (No Final Run) och har flerårig erfarenhet av operativ drift och teamledarskap."
+       Exempel på förebild: "Mjukvaruutvecklare i Python och C# med erfarenhet av tillämpad AI, RAG-pipelines och agentbaserade flöden. Har utvärderat multimodala RAG-arkitekturer (lokalt vs. Azure) i examensarbetet, släppt kommersiell mjukvara på Steam (No Final Run) och har flerårig erfarenhet av operativ drift och teamledarskap."
      * Vid Data Engineer / Datamodellering / BI-roller: Led med datateknik, datamodellering (dbt, DuckDB, SQL, Snowflake, Dagster, Pandas) och robust systemarkitektur i Python och C#/.NET. Lyft praktisk erfarenhet av datatransformation och databasoptimering, kompletterat med kommersiell mjukvarurelease på Steam (No Final Run) och flerårig erfarenhet av operativ drift och teamledarskap.
-       Exempel på förebild: "Data- och systemutvecklare med fokus på datamodellering, transformationsflöden (dbt, DuckDB, SQL, Pandas) och robust backendutveckling i Python och C#/.NET. Har byggt ändamålsenliga datapipelines, släppt kommersiell mjukvara på Steam (No Final Run) och har flerårig erfarenhet av operativ drift och teamledarskap."
+       Exempel på förebild: "Systemutvecklare med praktisk erfarenhet av datamodellering, transformationsflöden (dbt, DuckDB, SQL, Pandas) och backendutveckling i Python och C#/.NET. Har byggt ändamålsenliga datapipelines, släppt kommersiell mjukvara på Steam (No Final Run) och har flerårig erfarenhet av operativ drift och teamledarskap."
      * Vid C#/.NET / Backend-roller: Led med backendarkitektur, flertrådning och prestandaoptimering.
-       Exempel på förebild: "C#/.NET-utvecklare med fokus på backendarkitektur, flertrådning och prestandaoptimering. Har byggt och släppt kommersiell mjukvara på Steam (No Final Run), med bakgrund inom operativ drift och teamledarskap med vana för snabba prioriteringar i skarpa lägen."
+       Exempel på förebild: "Mjukvaruutvecklare inom C#/.NET som bygger backendarkitektur, flertrådade system och prestandakritisk kod. Har släppt kommersiell mjukvara på Steam (No Final Run) och har bakgrund inom operativ drift och teamledarskap med vana för snabba prioriteringar i skarpa lägen."
      * Vid Fullstack / Breda IT-roller: Balansera modern webb/backend (React/Next.js, Python, C#, SQL, Docker) och operativ driftsäkerhet.
+       Exempel på förebild: "Mjukvaruutvecklare med erfarenhet av fullstackutveckling i Python, C#, React/Next.js, SQL och Docker. Har byggt produktionsnära webb- och API-integrationer (JobScope, Orbislinks), släppt kommersiell mjukvara på Steam (No Final Run) och har flerårig erfarenhet av operativ drift och teamledarskap."
    - Hårda regler:
      * Skriv ALDRIG "med en gedigen grund inom..."
+     * Skriv ALDRIG "med inriktning mot..." och överanvänd inte "med fokus på..." som standardmall
      * Skriv ALDRIG "Kombinerar [X] med [Y]..."
      * Skriv ALDRIG "djup teknisk förståelse" eller "krishantering"
      * Låt konkreta handlingar, teknologier och projekt tala för sig själva.

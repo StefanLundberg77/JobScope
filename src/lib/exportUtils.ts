@@ -799,7 +799,7 @@ export function generateCoverLetterHtml(
       <h1 class="name">${escapeHtml(profile.fullName || "Stefan Lundberg")}</h1>
       <div class="title">${escapeHtml(
         translateJobTitle(
-          profile.title || (lang === "en" ? "Software Developer & AI Engineer" : "Systemutvecklare & AI-utvecklare"),
+          profile.title || (lang === "en" ? "Software Developer" : "Mjukvaruutvecklare"),
           lang
         )
       )}</div>
